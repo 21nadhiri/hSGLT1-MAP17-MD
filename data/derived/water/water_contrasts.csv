@@ -1,0 +1,11 @@
+contrast,question,metric,values_a,values_b,U,U_max,complete_separation,p_one_sided_exact,p_min_attainable
+complex > dapa1,dapagliflozin bound (same MAP17 complex),events_lumen,4 3 7,1 2 1,9.0,9,True,0.05,0.05
+complex > dapa1,dapagliflozin bound (same MAP17 complex),mean_waters_in_lumen,33.82 31.58 36.24,25.92 23.31 20.18,9.0,9,True,0.05,0.05
+apo > complex,MAP17 absent vs present,events_lumen,0 46 54,4 3 7,6.0,9,False,0.35,0.05
+apo > complex,MAP17 absent vs present,mean_waters_in_lumen,31.9 33.75 37.73,33.82 31.58 36.24,5.0,9,False,0.5,0.05
+t395a > complex,T395A vs wild type,events_lumen,16 9 3,4 3 7,6.5,9,False,0.25,0.05
+t395a > complex,T395A vs wild type,mean_waters_in_lumen,29.82 31.17 35.32,33.82 31.58 36.24,2.0,9,False,0.9,0.05
+complex > occluded,outward-facing vs occluded,events_lumen,4 3 7,0 0 9,6.0,9,False,0.3,0.05
+complex > occluded,outward-facing vs occluded,mean_waters_in_lumen,33.82 31.58 36.24,4.01 11.54 12.59,9.0,9,True,0.05,0.05
+inward > occluded,inward-facing vs occluded,events_lumen,21 0 9,0 0 9,6.5,9,False,0.35,0.05
+inward > occluded,inward-facing vs occluded,mean_waters_in_lumen,37.99 30.31 38.47,4.01 11.54 12.59,9.0,9,True,0.05,0.05

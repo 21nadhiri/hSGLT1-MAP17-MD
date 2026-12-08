@@ -1,0 +1,31 @@
+name: checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Syntax (Python, shell, JSON)
+        run: |
+          python -m py_compile analysis/*.py
+          bash -n analysis/run_all_300ns.sh
+          for f in analysis/*.json $(find data -name '*.json'); do python -m json.tool "$f" > /dev/null; done
+      - name: Figures from deposited data
+        env:
+          MPLBACKEND: Agg
+        run: |
+          pip install numpy matplotlib
+          mkdir -p out
+          python analysis/plot_ion_ztrace.py     --cache data/derived/fig3_cache --out out/ztrace
+          python analysis/plot_site_occupancy.py --cache data/derived/fig3_cache --out out/occupancy

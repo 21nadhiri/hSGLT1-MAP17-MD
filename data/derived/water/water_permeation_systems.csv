@@ -1,0 +1,7 @@
+system,label,n_replicas,total_ns,lumen_events_per_replica,lumen_events_pooled,other_route_events_pooled,dispersion_p,p_d_lumen_per_replica_1e-15,p_d_lumen_pooled_1e-15,p_d_lumen_pooled_95ci_1e-15,p_d_statement,mean_waters_in_lumen,mean_waters_in_lumen_range,bottleneck_waters_per_A_range
+apo,apo hSGLT1,3,900.0,0 46 54,100,34,0.0,0.000 2.300 2.701,1.667,withheld,"replicas 0.000-2.701e-15 cm3/s; pooled interval withheld (over-dispersed, p = 8.6e-12)",34.46,31.9-37.7,0.01-0.06
+complex,hSGLT1-MAP17,3,900.0,4 3 7,14,13,0.3951,0.200 0.150 0.350,0.2334,0.1276-0.3916,0.233e-15 cm3/s (95% 0.128-0.392),33.88,31.6-36.2,0.05-0.19
+dapa1,dapa-hSGLT1-MAP17,3,900.0,1 2 1,4,58,0.7788,0.050 0.100 0.050,0.0667,0.0182-0.1707,0.067e-15 cm3/s (95% 0.018-0.171),23.14,20.2-25.9,0.01-0.05
+inward,inward hSGLT1-MAP17,3,900.0,21 0 9,30,12,0.0,1.050 0.000 0.450,0.5001,withheld,"replicas 0.000-1.050e-15 cm3/s; pooled interval withheld (over-dispersed, p = 1.5e-05)",35.59,30.3-38.5,0.00-0.00
+occluded,occluded hSGLT1-MAP17,3,900.0,0 0 9,9,25,0.0001,0.000 0.000 0.450,0.15,withheld,"replicas 0.000-0.450e-15 cm3/s; pooled interval withheld (over-dispersed, p = 0.00012)",9.38,4.0-12.6,0.01-0.04
+t395a,T395A hSGLT1-MAP17,3,900.0,16 9 3,28,23,0.0107,0.800 0.450 0.150,0.4668,withheld,"replicas 0.150-0.800e-15 cm3/s; pooled interval withheld (over-dispersed, p = 0.011)",32.1,29.8-35.3,0.01-0.11

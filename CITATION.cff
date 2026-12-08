@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the manuscript and the Zenodo deposit."
+title: "MAP17 and sodium loading in human SGLT1: molecular dynamics analysis code and data"
+type: software
+authors:
+  - family-names: Kaijage
+    given-names: Nadhiri
+    affiliation: "Wrocław University of Science and Technology"
+  - family-names: Kraszewski
+    given-names: "S."
+    affiliation: "Wrocław University of Science and Technology"
+doi: 10.5281/zenodo.24637458
+license: MIT
+keywords:
+  - molecular dynamics
+  - SGLT1
+  - MAP17
+  - sodium binding
+  - NAMD
+  - MDAnalysis

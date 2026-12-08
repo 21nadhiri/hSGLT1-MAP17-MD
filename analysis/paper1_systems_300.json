@@ -1,0 +1,596 @@
+{
+  "_comment": "Filled from inventory.txt (19 Sep 2026), updated Oct 2026: inward/occluded extended to 300 ns; discard_ns set to 0 (full window, no discard -- production is unrestrained from frame 0). t2dapa replica2: c restarts from b, d from c (restart file, firsttimestep not updated so d repeats c's step labels), e from d -- chain prod,a,b,c,d,e with ignore_step_labels. Every seam is verified from coordinates. max_ns truncates each replica to the common analysis length. | 25 Nov 2026: max_ns 300 for every system (longest window common to all 21 replicas); the 200 ns file paper1_systems.json is kept unchanged for the robustness comparison.",
+  "root": "/path/to/trajectories",
+  "rc": 3.13,
+  "min_res": 2,
+  "dwell_ns": 1.0,
+  "discard_ns": 0.0,
+  "systems": {
+    "apo": {
+      "label": "apo hSGLT1",
+      "dir": "SGLT1R",
+      "psf": "step5_input.psf",
+      "paralogue": "hSGLT1",
+      "ion_segids": [
+        "HETB"
+      ],
+      "transporter_segids": [
+        "PROA"
+      ],
+      "map17_segid": null,
+      "length_ns": 1000,
+      "dt_ns": 0.1,
+      "rmsd_exclude": [
+        565,
+        631
+      ],
+      "replicas": {
+        "1": {
+          "dcd": [
+            "replica1/replica1_prod.dcd",
+            "replica1/replica1a_prod.dcd",
+            "replica1/replica1b_prod.dcd",
+            "replica1/replica1c_prod.dcd",
+            "replica1/replica1d_prod.dcd",
+            "replica1/replica1e_prod.dcd",
+            "replica1/replica1f_prod.dcd"
+          ],
+          "cfg": [
+            "replica1.inp",
+            "replica1a.inp",
+            "replica1b.inp",
+            "replica1c.inp",
+            "replica1d.inp",
+            "replica1e.inp",
+            "replica1f.inp"
+          ],
+          "log": [
+            "replica1/replica1.log",
+            "replica1/replica1a.log",
+            "replica1/replica1b.log",
+            "replica1/replica1c.log",
+            "replica1/replica1d.log",
+            "replica1/replica1e.log",
+            "replica1/replica1f.log"
+          ]
+        },
+        "2": {
+          "dcd": [
+            "replica2/replica2_prod.dcd",
+            "replica2/replica2a_prod.dcd",
+            "replica2/replica2b_prod.dcd",
+            "replica2/replica2c_prod.dcd",
+            "replica2/replica2d_prod.dcd",
+            "replica2/replica2e_prod.dcd",
+            "replica2/replica2f_prod.dcd"
+          ],
+          "cfg": [
+            "replica2.inp",
+            "replica2a.inp",
+            "replica2b.inp",
+            "replica2c.inp",
+            "replica2d.inp",
+            "replica2e.inp",
+            "replica2f.inp"
+          ],
+          "log": [
+            "replica2/replica2.log",
+            "replica2/replica2a.log",
+            "replica2/replica2b.log",
+            "replica2/replica2c.log",
+            "replica2/replica2d.log",
+            "replica2/replica2e.log",
+            "replica2/replica2f.log"
+          ]
+        },
+        "3": {
+          "dcd": [
+            "replica3/replica3_prod.dcd",
+            "replica3/replica3a_prod.dcd",
+            "replica3/replica3b_prod.dcd",
+            "replica3/replica3c_prod.dcd",
+            "replica3/replica3d_prod.dcd",
+            "replica3/replica3e_prod.dcd",
+            "replica3/replica3f_prod.dcd"
+          ],
+          "cfg": [
+            "replica3.inp",
+            "replica3a.inp",
+            "replica3b.inp",
+            "replica3c.inp",
+            "replica3d.inp",
+            "replica3e.inp",
+            "replica3f.inp"
+          ],
+          "log": [
+            "replica3/replica3.log",
+            "replica3/replica3a.log",
+            "replica3/replica3b.log",
+            "replica3/replica3c.log",
+            "replica3/replica3d.log",
+            "replica3/replica3e.log",
+            "replica3/replica3f.log"
+          ]
+        }
+      },
+      "max_ns": 300
+    },
+    "complex": {
+      "label": "hSGLT1-MAP17",
+      "dir": "SGLT17R",
+      "psf": "step5_input.psf",
+      "paralogue": "hSGLT1",
+      "ion_segids": [
+        "HETB"
+      ],
+      "transporter_segids": [
+        "PROA"
+      ],
+      "map17_segid": "PROB",
+      "length_ns": 1000,
+      "dt_ns": 0.1,
+      "rmsd_exclude": [
+        565,
+        631
+      ],
+      "replicas": {
+        "1": {
+          "dcd": [
+            "replica1/replica1_prod.dcd",
+            "replica1/replica1a_prod.dcd",
+            "replica1/replica1b_prod.dcd",
+            "replica1/replica1c_prod.dcd",
+            "replica1/replica1d_prod.dcd",
+            "replica1/replica1e_prod.dcd",
+            "replica1/replica1f_prod.dcd"
+          ],
+          "cfg": [
+            "replica1.inp",
+            "replica1a.inp",
+            "replica1b.inp",
+            "replica1c.inp",
+            "replica1d.inp",
+            "replica1e.inp",
+            "replica1f.inp"
+          ],
+          "log": [
+            "replica1/replica1.log",
+            "replica1/replica1a.log",
+            "replica1/replica1b.log",
+            "replica1/replica1c.log",
+            "replica1/replica1d.log",
+            "replica1/replica1e.log",
+            "replica1/replica1f.log"
+          ]
+        },
+        "2": {
+          "dcd": [
+            "replica2/replica2_prod.dcd",
+            "replica2/replica2a_prod.dcd",
+            "replica2/replica2b_prod.dcd",
+            "replica2/replica2c_prod.dcd",
+            "replica2/replica2d_prod.dcd",
+            "replica2/replica2e_prod.dcd",
+            "replica2/replica2f_prod.dcd"
+          ],
+          "cfg": [
+            "replica2.inp",
+            "replica2a.inp",
+            "replica2b.inp",
+            "replica2c.inp",
+            "replica2d.inp",
+            "replica2e.inp",
+            "replica2f.inp"
+          ],
+          "log": [
+            "replica2/replica2.log",
+            "replica2/replica2a.log",
+            "replica2/replica2b.log",
+            "replica2/replica2c.log",
+            "replica2/replica2d.log",
+            "replica2/replica2e.log",
+            "replica2/replica2f.log"
+          ]
+        },
+        "3": {
+          "dcd": [
+            "replica3/replica3_prod.dcd",
+            "replica3/replica3a_prod.dcd",
+            "replica3/replica3b_prod.dcd",
+            "replica3/replica3c_prod.dcd",
+            "replica3/replica3d_prod.dcd",
+            "replica3/replica3e_prod.dcd",
+            "replica3/replica3f_prod.dcd"
+          ],
+          "cfg": [
+            "replica3.inp",
+            "replica3a.inp",
+            "replica3b.inp",
+            "replica3c.inp",
+            "replica3d.inp",
+            "replica3e.inp",
+            "replica3f.inp"
+          ],
+          "log": [
+            "replica3/replica3.log",
+            "replica3/replica3a.log",
+            "replica3/replica3b.log",
+            "replica3/replica3c.log",
+            "replica3/replica3d.log",
+            "replica3/replica3e.log",
+            "replica3/replica3f.log"
+          ]
+        }
+      },
+      "max_ns": 300
+    },
+    "dapa1": {
+      "label": "dapa-hSGLT1-MAP17",
+      "dir": "t1dapa",
+      "psf": "step5_input.psf",
+      "paralogue": "hSGLT1",
+      "ion_segids": [
+        "HETC"
+      ],
+      "transporter_segids": [
+        "PROA",
+        "PROB",
+        "PROC"
+      ],
+      "map17_segid": "PROD",
+      "length_ns": 500,
+      "dt_ns": 0.1,
+      "rmsd_exclude": [
+        565,
+        631
+      ],
+      "replicas": {
+        "1": {
+          "dcd": [
+            "replica1/replica1_prod.dcd",
+            "replica1/replica1a_prod.dcd",
+            "replica1/replica1b_prod.dcd"
+          ],
+          "cfg": [
+            "replica1.inp",
+            "replica1a.inp",
+            "replica1b.inp"
+          ],
+          "log": [
+            "replica1/replica1.log",
+            "replica1/replica1a.log",
+            "replica1/replica1b.log"
+          ]
+        },
+        "2": {
+          "dcd": [
+            "replica2/replica2_pro.dcd",
+            "replica2/replica2a_pro.dcd",
+            "replica2/replica2b_pro.dcd"
+          ],
+          "cfg": [
+            "replica2.inp",
+            "replica2a.inp",
+            "replica2b.inp"
+          ],
+          "log": [
+            "replica2/replica2.log",
+            "replica2/replica2a.log",
+            "replica2/replica2b.log"
+          ]
+        },
+        "3": {
+          "dcd": [
+            "replica3/replica3_pro.dcd",
+            "replica3/replica3a_pro.dcd",
+            "replica3/replica3b_pro.dcd"
+          ],
+          "cfg": [
+            "replica3.inp",
+            "replica3a.inp",
+            "replica3b.inp"
+          ],
+          "log": [
+            "replica3/replica3.log",
+            "replica3/replica3a.log",
+            "replica3/replica3b.log"
+          ]
+        }
+      },
+      "max_ns": 300,
+      "ligand_segid": "HETA"
+    },
+    "dapa2": {
+      "label": "dapa-hSGLT2-MAP17",
+      "dir": "t2dapa",
+      "psf": "step5_input.psf",
+      "paralogue": "hSGLT2",
+      "ion_segids": [
+        "HETA"
+      ],
+      "transporter_segids": [
+        "PROA"
+      ],
+      "map17_segid": "PROB",
+      "length_ns": 500,
+      "dt_ns": 0.1,
+      "rmsd_exclude": [
+        559,
+        650
+      ],
+      "replicas": {
+        "1": {
+          "dcd": [
+            "replica1/replica1_prod.dcd",
+            "replica1/replica1a_prod.dcd",
+            "replica1/replica1b_prod.dcd"
+          ],
+          "cfg": [
+            "replica1.inp",
+            "replica1a.inp",
+            "replica1b.inp"
+          ],
+          "log": [
+            "replica1/replica1.log",
+            "replica1/replica1a.log",
+            "replica1/replica1b.log"
+          ]
+        },
+        "2": {
+          "dcd": [
+            "replica2/replica2_prod.dcd",
+            "replica2/replica2a_prod.dcd",
+            "replica2/replica2b_prod.dcd",
+            "replica2/replica2c_prod.dcd",
+            "replica2/replica2d_prod.dcd",
+            "replica2/replica2e_prod.dcd"
+          ],
+          "cfg": [
+            "replica2.inp",
+            "replica2a.inp",
+            "replica2b.inp",
+            "replica2c.inp",
+            "replica2d.inp",
+            "replica2e.inp"
+          ],
+          "log": [
+            "replica2/replica2.log",
+            "replica2/replica2a.log",
+            "replica2/replica2b.log",
+            "replica2/replica2c.log",
+            "replica2/replica2d.log",
+            "replica2/replica2e.log"
+          ],
+          "ignore_step_labels": true
+        },
+        "3": {
+          "dcd": [
+            "replica3/replica3_prod.dcd",
+            "replica3/replica3a_prod.dcd",
+            "replica3/replica3b_prod.dcd",
+            "replica3/replica3c_prod.dcd"
+          ],
+          "cfg": [
+            "replica3.inp",
+            "replica3a.inp",
+            "replica3b.inp",
+            "replica3c.inp"
+          ],
+          "log": [
+            "replica3/replica3.log",
+            "replica3/replica3a.log",
+            "replica3/replica3b.log",
+            "replica3/replica3c.log"
+          ]
+        }
+      },
+      "max_ns": 300,
+      "ligand_segid": "HETB"
+    },
+    "inward": {
+      "label": "inward hSGLT1-MAP17",
+      "dir": "7SLA",
+      "psf": "step5_input.psf",
+      "paralogue": "hSGLT1",
+      "ion_segids": [
+        "HETA"
+      ],
+      "transporter_segids": [
+        "PROA"
+      ],
+      "map17_segid": "PROB",
+      "length_ns": 300,
+      "dt_ns": 0.1,
+      "rmsd_exclude": [
+        565,
+        631
+      ],
+      "replicas": {
+        "1": {
+          "dcd": [
+            "r1/prod*.dcd"
+          ],
+          "cfg": [
+            "prod_r1.inp",
+            "prod2_r1.inp",
+            "prod3_r1.inp"
+          ],
+          "log": [
+            "r1/prod_r1.out",
+            "r1/prod2_r1.out",
+            "r1/prod3_r1.out"
+          ]
+        },
+        "2": {
+          "dcd": [
+            "r2/prod*.dcd"
+          ],
+          "cfg": [
+            "prod_r2.inp",
+            "prod2_r2.inp",
+            "prod3_r2.inp"
+          ],
+          "log": [
+            "r2/prod_r2.out",
+            "r2/prod2_r2.out",
+            "r2/prod3_r2.out"
+          ]
+        },
+        "3": {
+          "dcd": [
+            "r3/prod*.dcd"
+          ],
+          "cfg": [
+            "prod_r3.inp",
+            "prod2_r3.inp",
+            "prod3_r3.inp"
+          ],
+          "log": [
+            "r3/prod_r3.out",
+            "r3/prod2_r3.out",
+            "r3/prod3_r3.out"
+          ]
+        }
+      },
+      "max_ns": 300
+    },
+    "occluded": {
+      "label": "occluded hSGLT1-MAP17",
+      "dir": "7YNI",
+      "psf": "step5_input.psf",
+      "paralogue": "hSGLT1",
+      "ion_segids": [
+        "HETA"
+      ],
+      "transporter_segids": [
+        "PROA"
+      ],
+      "map17_segid": "PROB",
+      "length_ns": 300,
+      "dt_ns": 0.1,
+      "rmsd_exclude": [
+        565,
+        631
+      ],
+      "replicas": {
+        "1": {
+          "dcd": [
+            "r1/prod*.dcd"
+          ],
+          "cfg": [
+            "prod_r1.inp",
+            "prod2_r1.inp",
+            "prod2e_r1.inp"
+          ],
+          "log": [
+            "r1/prod_r1.out",
+            "r1/prod2_r1.out",
+            "r1/prod2e_r1.out"
+          ]
+        },
+        "2": {
+          "dcd": [
+            "r2/prod*.dcd"
+          ],
+          "cfg": [
+            "prod_r2.inp",
+            "prod2_r2.inp"
+          ],
+          "log": [
+            "r2/prod_r2.out",
+            "r2/prod2_r2.out"
+          ]
+        },
+        "3": {
+          "dcd": [
+            "r3/prod*.dcd"
+          ],
+          "cfg": [
+            "prod_r3.inp",
+            "prod2_r3.inp"
+          ],
+          "log": [
+            "r3/prod_r3.out",
+            "r3/prod2_r3.out"
+          ]
+        }
+      },
+      "max_ns": 300,
+      "n_replicas_note": "all three replicas now >= 300 ns; max_ns=300 gives matched window n=3"
+    },
+    "t395a": {
+      "label": "T395A hSGLT1-MAP17",
+      "dir": "T395A",
+      "psf": "step5_input.psf",
+      "paralogue": "hSGLT1_T395A",
+      "ion_segids": [
+        "HETA",
+        "HETB"
+      ],
+      "transporter_segids": [
+        "PROA"
+      ],
+      "map17_segid": "PROB",
+      "length_ns": 300,
+      "dt_ns": 0.1,
+      "rmsd_exclude": [
+        565,
+        631
+      ],
+      "replicas": {
+        "1": {
+          "dcd": [
+            "r1/prod*.dcd"
+          ],
+          "cfg": [
+            "prod_r1.inp",
+            "prod2_r1.inp",
+            "prod3_r1.inp"
+          ],
+          "log": [
+            "r1/prod_r1.out",
+            "r1/prod2_r1.out",
+            "r1/prod3_r1.out"
+          ]
+        },
+        "2": {
+          "dcd": [
+            "r2/prod*.dcd"
+          ],
+          "cfg": [
+            "prod_r2.inp",
+            "prod2_r2.inp",
+            "prod3_r2.inp"
+          ],
+          "log": [
+            "r2/prod_r2.out",
+            "r2/prod2_r2.out",
+            "r2/prod3_r2.out"
+          ]
+        },
+        "3": {
+          "dcd": [
+            "r3/prod*.dcd"
+          ],
+          "cfg": [
+            "prod_r3.inp",
+            "prod2_r3.inp",
+            "prod3_r3.inp"
+          ],
+          "log": [
+            "r3/prod_r3.out",
+            "r3/prod2_r3.out",
+            "r3/prod3_r3.out"
+          ]
+        }
+      },
+      "max_ns": 300
+    }
+  },
+  "main_systems": [
+    "apo",
+    "complex",
+    "dapa1",
+    "t395a"
+  ]
+}
